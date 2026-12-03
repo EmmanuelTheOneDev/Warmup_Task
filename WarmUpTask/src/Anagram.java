@@ -4,9 +4,10 @@ public class Anagram {
         int count = 0;
 
         for(int index = 0; index < firstString.length(); index++) {
-            String letter =  firstString.charAt(index) + "";
-            if(secondString.contains(letter)) {
-                count++;
+            for(int secondIndex = 0; secondIndex < secondString.length(); secondIndex++) {
+                if(firstString.charAt(index) == secondString.charAt(secondIndex)){
+                    count++;
+                }
             }
         }
 
